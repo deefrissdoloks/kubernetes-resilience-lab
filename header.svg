@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050a12"/><stop offset="1" stop-color="#0d1a2c"/></linearGradient>
+<filter id="g"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#3fa9ff" opacity=".18"/></pattern></defs>
+<rect width="1000" height="230" rx="16" fill="url(#bg)"/><rect width="1000" height="230" rx="16" fill="url(#d)"/>
+<path d="M60 70 H900" stroke="#3fa9ff" stroke-opacity=".12" stroke-width="1" stroke-dasharray="3 7"/><path d="M60 98 H900" stroke="#3fa9ff" stroke-opacity=".12" stroke-width="1" stroke-dasharray="3 7"/><path d="M60 126 H900" stroke="#3fa9ff" stroke-opacity=".12" stroke-width="1" stroke-dasharray="3 7"/><path d="M60 154 H900" stroke="#3fa9ff" stroke-opacity=".12" stroke-width="1" stroke-dasharray="3 7"/>
+<path id="p" d="M40 40 H300 V110 H560 V70 H960" fill="none" stroke="#3fa9ff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<circle r="5" fill="#3fa9ff" filter="url(#g)"><animateMotion dur="5s" repeatCount="indefinite" path="M40 40 H300 V110 H560 V70 H960"/></circle>
+<circle r="4" fill="#ffb547" filter="url(#g)"><animateMotion dur="5s" begin="-2.5s" repeatCount="indefinite" path="M960 70 H560 V110 H300 V40 H40"/></circle>
+<text x="40" y="100" font-family="sans-serif" font-size="46" font-weight="800" fill="#eef6ff">Kubernetes Resilience Lab</text>
+<text x="40" y="136" font-family="monospace" font-size="16" fill="#8fa2bd">Breaking things on purpose to see how Kubernetes recovers.</text>
+<text x="40" y="24" font-family="monospace" font-size="12" fill="#3fa9ff">~/defris.sys / kubernetes-resilience-lab</text>
+<g transform="translate(40,182)"><rect width="102" height="26" rx="13" fill="none" stroke="#3fa9ff" stroke-opacity=".6"/><text x="11" y="18" font-family="monospace" font-size="12" fill="#3fa9ff">Kubernetes</text></g><g transform="translate(130,182)"><rect width="78" height="26" rx="13" fill="none" stroke="#3fa9ff" stroke-opacity=".6"/><text x="11" y="18" font-family="monospace" font-size="12" fill="#3fa9ff">kubectl</text></g><g transform="translate(156,182)"><rect width="46" height="26" rx="13" fill="none" stroke="#3fa9ff" stroke-opacity=".6"/><text x="11" y="18" font-family="monospace" font-size="12" fill="#3fa9ff">HPA</text></g><g transform="translate(430,182)"><rect width="118" height="26" rx="13" fill="none" stroke="#3fa9ff" stroke-opacity=".6"/><text x="11" y="18" font-family="monospace" font-size="12" fill="#3fa9ff">Self-healing</text></g>
+</svg>
