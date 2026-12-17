@@ -1,6 +1,6 @@
 <div align="center">
 
-![Kubernetes Resilience Lab](assets/header.svg)
+![Kubernetes Resilience Lab](header.svg)
 
 **Breaking things on purpose to see how Kubernetes recovers.**
 
